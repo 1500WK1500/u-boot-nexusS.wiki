@@ -12,6 +12,6 @@ Use the goni board as starting point for the Google Nexus S because both use the
 ## Additional information
 The Google Nexus S uses a Samsung S5PC110 SoC.
 A direct boot of u-boot is not possible because the bootloader have to be signed.
-However only the first stage have to signed and thanks to AdamOutlow it is possible to run costom code on the Google Nexus S. 
+However only the first stage have to signed and thanks to AdamOutler it is possible to run costom code on the Google Nexus S. 
 
 See: [http://forum.xda-developers.com/nexus-s/development/i9020t-nexus-s-development-platform-aka-t1566475](http://forum.xda-developers.com/nexus-s/development/i9020t-nexus-s-development-platform-aka-t1566475)
