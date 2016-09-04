@@ -36,3 +36,8 @@ A direct boot of u-boot is not possible because the bootloader have to be signed
 However only the first stage have to signed and thanks to AdamOutler it is possible to run costom code on the Google Nexus S. 
 
 See: [http://forum.xda-developers.com/nexus-s/development/i9020t-nexus-s-development-platform-aka-t1566475](http://forum.xda-developers.com/nexus-s/development/i9020t-nexus-s-development-platform-aka-t1566475)
+
+### Components
+* **SoC:**  S5PC110A01 1GHz Cortex A8 Hummingbird Processor
+* **RAM:**  Samsung KB100D00WM-A453
+* **EMMC:** SanDisk SDIN4C2 16GB
